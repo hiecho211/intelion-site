@@ -16,9 +16,9 @@ export const metadata: Metadata = {
   title: "Intelion",
   description: "Intelion",
   icons: {
-    icon: [{ url: "/logo.png?v=2", type: "image/png" }],
-    shortcut: "/logo.png?v=2",
-    apple: "/logo.png?v=2",
+    icon: "/icon.svg?v=3",
+    shortcut: "/icon.svg?v=3",
+    apple: "/logo.png?v=3",
   },
 };
 
