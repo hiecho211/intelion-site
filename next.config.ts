@@ -12,6 +12,16 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async rewrites() {
+    return {
+      beforeFiles: [
+        {
+          source: "/",
+          destination: "/intelion.html",
+        },
+      ],
+    };
+  },
 };
 
 export default nextConfig;
